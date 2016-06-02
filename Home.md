@@ -1,0 +1,11 @@
+#MINOTAUR
+
+MINOTAUR is a framework for developing algorithms for mixed-integer nonlinear optimization problems. It is free and open-source.
+
+#Important Links
+* MINOTAUR Home Page at Argonne
+* Download release version with third-party libraries (open-source only)
+* Download nightly builds (coming soon)
+* Documentation
+* Join the mailing list
+* See existing issues and file new ones
